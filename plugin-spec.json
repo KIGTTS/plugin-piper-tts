@@ -9,7 +9,7 @@
   "runtime": "android-dex",
   "license": "GPL-3.0-only",
   "dependencies": {
-    "service.speech-synthesis": "^0.8.1"
+    "service.speech-synthesis": "^1.0.0"
   },
   "capabilities": [
     "tts",

@@ -20,5 +20,23 @@
   "permissionPurposes": {
     "tts": "使用已导入的语音模型，在设备上将文字合成为朗读音频。",
     "voice-packs": "导入、选择和移除 Piper 语音包，提供可用于朗读的声音。"
+  },
+  "permissionPurposeLocalizations": {
+    "en": {
+      "tts": "Turn text into read-aloud audio on your device with an imported voice model.",
+      "voice-packs": "Import, select, and remove Piper voice packs to make their voices available for reading aloud."
+    },
+    "ja": {
+      "tts": "インポートした音声モデルで、テキストの読み上げ音声を端末上で合成します。",
+      "voice-packs": "読み上げに使う Piper 音声パックをインポート、選択、削除します。"
+    },
+    "ko": {
+      "tts": "가져온 음성 모델로 기기에서 텍스트를 읽어 주는 오디오를 합성합니다.",
+      "voice-packs": "읽어 주기에 사용할 Piper 음성 팩을 가져오거나 선택하거나 제거합니다."
+    },
+    "zh-TW": {
+      "tts": "使用已匯入的語音模型，在裝置上將文字合成為朗讀音訊。",
+      "voice-packs": "匯入、選擇或移除 Piper 語音套件，提供可供朗讀的聲音。"
+    }
   }
 }
